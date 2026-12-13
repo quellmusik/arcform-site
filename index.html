@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Arcform — Commercial leadership for energy-technology companies</title>
+<title>Arcform — Is your utility pilot worth scaling?</title>
 <meta name="description" content="Arcform advises companies selling into the electrical and energy markets — commercial strategy, partnerships, and business development, led personally by an operator who has run these businesses from the inside.">
 <script type="application/ld+json">
 {
@@ -43,19 +43,25 @@
 <header class="hero" id="top">
   <div class="hero-bar">
     <a class="wordmark" href="#top">arcform</a>
-    <nav class="hero-nav" aria-label="Sections">
+    <div class="nav-menu"><button class="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="hero-nav" id="site-nav" aria-label="Sections">
       <a href="#practice">Practice</a><span class="dot">·</span>
       <a href="#engage">How we engage</a><span class="dot">·</span>
       <a href="#track-record">Track record</a><span class="dot">·</span>
       <a href="#principal">Principal</a><span class="dot">·</span>
       <a href="#contact">Contact</a>
-    </nav>
+    </nav></div>
   </div>
   <div class="hero-copy">
-    <h1>Commercial leadership for energy-technology companies.</h1>
+    <h1>Is your utility pilot worth scaling?</h1>
+    <p class="hero-sub">Get a written recommendation to advance, reset or stop within 10 business days.</p>
     <p class="hero-cred">Led by the former general manager of HD Supply’s $120M smart-grid business.</p>
-    <p class="hero-sub">Commercial strategy, partnerships, and business development — led personally by an operator who has run these businesses from the inside.</p>
-    <a class="hero-cta" href="#contact">Start with a conversation <span aria-hidden="true">→</span></a>
+    <div class="hero-actions">
+      <a class="hero-cta" href="#engage">Explore the Decision Sprint <span aria-hidden="true">→</span></a>
+      <a class="hero-email" href="mailto:arcform@quellcontent.com">Email first</a>
+      <a class="hero-book" href="https://calendly.com/samwatts/20-minute-intro-call">Book a 20-minute intro call</a>
+    </div>
+    <p class="hero-advisory">Commercial leadership for energy-technology companies — commercial strategy, partnerships, and business development, led personally by an operator who has run these businesses from the inside.</p>
   </div>
   <div class="hero-proof" aria-label="Track record highlights">
     <div class="hero-stat">
@@ -125,7 +131,13 @@
         <h3>STOP</h3>
         <p>— end it cleanly and redeploy the capital.</p>
       </div>
-      <p class="sprint-smallprint">A decision memo plus a 60-minute executive readout — the memo delivered within 10 business days of kickoff. Scoped in writing before work begins. Follow-on forms: implementation support after the decision, ongoing advisory, and fractional commercial leadership. Every engagement is scoped individually and quoted in writing: fixed price, defined deliverable, agreed date.</p>
+      <ul class="sprint-deliverables">
+        <li>Written decision memo</li>
+        <li>60-minute executive readout</li>
+        <li>Delivery within 10 business days of kickoff</li>
+        <li>Fixed fee agreed upfront</li>
+      </ul>
+      <p class="sprint-smallprint">Scoped in writing before work begins. Follow-on forms: implementation support after the decision, ongoing advisory, and fractional commercial leadership.</p>
     </div>
   </div>
 </section>
@@ -143,6 +155,10 @@
       <p class="stat-figure">$80M</p>
       <p class="stat-caption">Key-accounts portfolio led at GE Current, selling complex programs to Fortune 100 customers.</p>
     </div>
+  </div>
+  <div class="track-case">
+    <p class="kicker">Prior executive experience</p>
+    <p><strong>$38M → $122M qualified pipeline in six months</strong> at a renewables and storage developer — commercial leadership from inside the business, the same operator judgment Arcform now brings to client decisions.</p>
   </div>
   <p class="track-award">President’s Choice Award — HD Supply’s top honor, selected from 20,000 eligible associates.</p>
 </section>
@@ -178,5 +194,6 @@
 </footer>
 
 <script defer src="https://wajo.ai/widget/loader.js" data-wajo-widget="a87bdae8-b1a2-4d72-9160-7aaf8c82044c"></script>
+<script>document.querySelector(".nav-toggle").addEventListener("click",function(){var n=document.getElementById("site-nav");var o=n.classList.toggle("open");this.setAttribute("aria-expanded",o);});document.querySelectorAll("#site-nav a").forEach(function(a){a.addEventListener("click",function(){document.getElementById("site-nav").classList.remove("open");document.querySelector(".nav-toggle").setAttribute("aria-expanded","false");});});</script>
 </body>
 </html>
